@@ -8,4 +8,4 @@ Same conventions as `AGENTS.md`: written in English, every entry prefixed with i
 
 ## Rules
 
-- **2026-12-07 — Produce a detailed plan document.** The planning phase of every project must produce a detailed plan document at `<project>/plan/<project>-plan.md`, where `<project>` is the project directory name. The plan must be detailed enough for the implementation phase to be broken down into concrete execution tasks from it alone.
+- **2026-12-07 — Produce a detailed plan document.** The planning phase of every solution must produce a detailed plan document at `solutions/<solution>/plan/<solution>-plan.md`, where `<solution>` is the solution directory name. The plan must be detailed enough for the implementation phase to be broken down into concrete execution tasks from it alone.
