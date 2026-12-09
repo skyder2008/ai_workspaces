@@ -1,8 +1,8 @@
 # tech-stack-rules.md
 
-Scoped rules for the default technology stack used in implementation work. Read this file before implementing a project, together with `implement-rules.md`.
+Scoped rules for the default technology stack used in implementation work. Read this file before implementing a project, together with `implement-rules.md` in the same directory.
 
-These rules apply together with the global rules in `AGENTS.md`. On conflict, follow `AGENTS.md` and point out the conflict to the user.
+These rules apply together with the global rules in `AGENTS.md` in the workspace root. On conflict, follow `AGENTS.md` and point out the conflict to the user.
 
 Same conventions as `AGENTS.md`: written in English, every entry prefixed with its date (`YYYY-MM-DD`), and any change reported to the user.
 

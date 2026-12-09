@@ -7,11 +7,11 @@
 | 文件 | 作用域 | 何时读取 |
 | --- | --- | --- |
 | `AGENTS.md` | 全局规则 | 任何时候 |
-| `plan-rules.md` | 方案计划规则 | 做计划类工作前 |
-| `implement-rules.md` | 方案实现规则 | 做实现类工作前 |
-| `tech-stack-rules.md` | 技术栈默认规则 | 做实现类工作前，与 `implement-rules.md` 一起读 |
+| `rules/plan-rules.md` | 方案计划规则 | 做计划类工作前 |
+| `rules/implement-rules.md` | 方案实现规则 | 做实现类工作前 |
+| `rules/tech-stack-rules.md` | 技术栈默认规则 | 做实现类工作前，与 `rules/implement-rules.md` 一起读 |
 
-层级关系：`AGENTS.md` 是全局规则，三个 scoped 规则文件与全局规则同时生效；两者冲突时以 `AGENTS.md` 为准，并需要向用户指出冲突。
+层级关系：`AGENTS.md` 是全局规则，位于工作区根目录；三个 scoped 规则文件位于 `rules/` 目录，与全局规则同时生效；两者冲突时以 `AGENTS.md` 为准，并需要向用户指出冲突。
 
 ## 共同约定
 
@@ -43,6 +43,6 @@ git push
 
 ## 不纳入版本控制的内容
 
-`.gitignore` 采用白名单方式：除 4 个规则文件和本 README 外，工作区根目录下的其他内容一律不跟踪，包括方案目录（如 `HabitTrack/`）、`.workbuddy/`（本机工作记忆）、`.agents/`（本地技能）。
+`.gitignore` 采用白名单方式：工作区根目录下除 `AGENTS.md`、`README.md`、`.gitignore` 和 `rules/` 目录之外，其他内容一律不跟踪，包括方案目录（如 `HabitTrack/`）、`.workbuddy/`（本机工作记忆）、`.agents/`（本地技能）。
 
-新建方案目录时无需手动配置，会自动被忽略。
+新建方案目录时无需手动配置，会自动被忽略。`rules/` 目录整体纳入跟踪，因此在该目录下新增规则文件不需要改 `.gitignore`。

@@ -19,9 +19,9 @@ Global working rules for this workspace. Every agent working here must read and 
 
 ## Rule files
 
-- **2026-12-07 — Scoped rule files.** This file holds global rules only. Planning rules belong in `plan-rules.md`, implementation rules in `implement-rules.md`, and technology stack rules in `tech-stack-rules.md`; all three live in the workspace root. The scoped files follow the same conventions as this one: written in English, every entry dated `YYYY-MM-DD`, and any change reported to the user.
-- **2026-12-07 — Read the scoped rules before working.** Before doing planning work (writing or revising a plan, proposal, or design), read `plan-rules.md` first; before doing implementation work (writing, changing, or debugging code), read `implement-rules.md` and `tech-stack-rules.md` first. The scoped rules apply together with the global rules in this file.
-- **2026-12-07 — Global rules win on conflict.** When a rule in `plan-rules.md`, `implement-rules.md`, or `tech-stack-rules.md` conflicts with a global rule in this file, follow the global rule by default, and point out the conflict to the user.
+- **2026-12-07 — Scoped rule files.** This file holds global rules only. Planning rules belong in `rules/plan-rules.md`, implementation rules in `rules/implement-rules.md`, and technology stack rules in `rules/tech-stack-rules.md`; all three live in the `rules/` directory. The scoped files follow the same conventions as this one: written in English, every entry dated `YYYY-MM-DD`, and any change reported to the user.
+- **2026-12-07 — Read the scoped rules before working.** Before doing planning work (writing or revising a plan, proposal, or design), read `rules/plan-rules.md` first; before doing implementation work (writing, changing, or debugging code), read `rules/implement-rules.md` and `rules/tech-stack-rules.md` first. The scoped rules apply together with the global rules in this file.
+- **2026-12-07 — Global rules win on conflict.** When a rule in `rules/plan-rules.md`, `rules/implement-rules.md`, or `rules/tech-stack-rules.md` conflicts with a global rule in this file, follow the global rule by default, and point out the conflict to the user.
 
 ## Maintaining rules
 
@@ -30,7 +30,7 @@ Global working rules for this workspace. Every agent working here must read and 
 
 ### Adding or changing a rule
 
-1. Put the rule in the file that matches its scope: planning rules in `plan-rules.md`, implementation rules in `implement-rules.md`, technology stack rules in `tech-stack-rules.md`, everything else in this file.
+1. Put the rule in the file that matches its scope: planning rules in `rules/plan-rules.md`, implementation rules in `rules/implement-rules.md`, technology stack rules in `rules/tech-stack-rules.md`, everything else in this file.
 2. Add the rule under the matching section in this file, prefixed with the current date: `- **YYYY-MM-DD — Short title.** Rule text.`
 3. Keep existing entries as they are. If an existing rule must be revised, update its text and note the revision date instead of deleting the history.
 4. After writing, tell the user exactly which entries were added, changed, or removed.

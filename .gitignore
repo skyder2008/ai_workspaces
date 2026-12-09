@@ -1,10 +1,8 @@
 # Whitelist approach: ignore everything in the workspace root by default,
-# then re-include only the rule files and repo docs.
+# then re-include only the global rules, the repo docs and the rules/ directory.
 /*
 
 !/.gitignore
 !/AGENTS.md
-!/plan-rules.md
-!/implement-rules.md
-!/tech-stack-rules.md
 !/README.md
+!/rules/
